@@ -6,7 +6,7 @@
 /* PDF-inspired portfolio grids: 3 x 3 with the category title in the centre */
 .portfolio-category { margin: 0 0 58px; }
 .portfolio-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; background:#f4f1eb; }
-.portfolio-item, .portfolio-title { display:block; min-width:0; aspect-ratio:0.72; overflow:hidden; }
+.portfolio-item, .portfolio-title { display:block; min-width:0; aspect-ratio:1 / 1; overflow:hidden; }
 .portfolio-item img { display:block; width:100%; height:100%; object-fit:cover; transition:transform .45s ease; }
 .portfolio-item:hover img { transform:scale(1.035); }
 .portfolio-title { display:flex; align-items:center; justify-content:center; text-align:center; padding:12px; background:#e9ece9; color:#22211f; }
@@ -18,8 +18,13 @@
 .lightbox-close { position:absolute; top:18px; right:28px; border:0; background:transparent; color:#fff; font-size:42px; cursor:pointer; line-height:1; }
 @media(max-width:650px) {
  .portfolio-grid { gap:5px; }
- .portfolio-item, .portfolio-title { aspect-ratio:0.68; }
+ .portfolio-item, .portfolio-title { aspect-ratio:1 / 1; }
  .portfolio-title { padding:5px; }
  .portfolio-title span { font-size:clamp(10px,3vw,16px); letter-spacing:.5px; }
  .portfolio-category { margin-bottom:38px; }
 }
+
+/* Header brand mark: use the supplied full ECOM Capture logo more clearly. */
+.brand img { width:68px; height:52px; object-fit:contain; flex:0 0 auto; }
+.site-header { min-height:88px; height:auto; }
+@media(max-width:650px){ .site-header { min-height:70px; height:70px; } .brand img { width:58px; height:44px; } }
