@@ -1,22 +1,27 @@
-# Othmane Saaid | ECOM Capture — Website starter
+OTHMANE SAAID — ECOM CAPTURE PORTFOLIO
+======================================
 
-This is a static, responsive portfolio website built with HTML, CSS and JavaScript. It uses photographs and the ECOM Capture logo extracted from the PDF portfolio supplied by Othmane Saaid. No external stock photographs are used.
+This is the updated static website package (HTML, CSS and JavaScript).
 
-## Preview locally
-Open `index.html` in a browser. For best results, use a small local web server (for example VS Code Live Server).
+Portfolio update:
+- Recreated the five photography categories from the supplied 5-page PDF.
+- Preserved the order: Wedding, Portrait, Events & Concerts, Aerial & Drone, Product.
+- Each category uses the original 3-column / 3-row arrangement, with its title tile in the centre.
+- Included all 40 photographs in the sequence shown in the PDF.
+- Added a click-to-enlarge lightbox for the portfolio photographs.
+- Kept the website responsive for desktop, tablet and mobile.
 
-## Publish free with GitHub Pages
-1. Create/sign in to a GitHub account.
-2. Create a **public** repository named `othmane-portfolio` (or `username.github.io` for a root site).
-3. Upload all files and folders from this package, keeping `index.html` at the repository root.
-4. Open repository **Settings → Pages**.
-5. Under Build and deployment, choose **Deploy from a branch**, select `main` and `/ (root)`, then Save.
-6. GitHub will show the public website address after deployment.
+Files:
+- index.html
+- style.css
+- script.js
+- assets/
 
-## Before publishing
-- Review every photograph and replace any image you do not want online.
-- The product images marked AI-generated in the PDF were deliberately excluded from this first draft.
-- The Video section currently describes services; add a showreel link when ready.
-- Contact details are public on the site as requested.
-- Add a legally appropriate Impressum and Privacy Policy before using the website commercially in Germany/EU. This starter does not provide legal advice or those legal pages.
-- Experience figures (18+ / 20+) are shown as stated in the supplied PDF.
+PUBLISHING WITH GITHUB PAGES
+1. Unzip this package.
+2. Open your existing GitHub repository.
+3. Upload/replace the website files and the complete assets folder.
+4. Commit the changes to the main branch.
+5. Keep GitHub Pages configured to deploy from main / root.
+
+Important: Do not upload only index.html. The complete assets folder is required.
